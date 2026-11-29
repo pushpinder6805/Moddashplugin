@@ -6,6 +6,13 @@ It preserves the original three-tab layout, styles, title search, category hiera
 See more / Show less, newest-first ordering, permanent staff ordering, New Resource,
 category management, edit/delete controls, and resource-topic banner/back link.
 
+Staff (administrators and moderators) can also use **Edit resource** and
+**Delete resource** in the banner on each resource topic. Editing opens the
+resource's first post in the Discourse composer. Deletion asks for confirmation
+and returns to that resource's library after success. These controls are hidden
+from members and anonymous visitors; Discourse's existing server permissions
+continue to apply.
+
 The default order is creation date, newest first. Staff can use the existing
 Reorder mode, Move up / Move down and Save Order controls. Saved orders are stored
 per category in Discourse's database (`plugin_store_rows`), returned to all permitted
