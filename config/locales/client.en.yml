@@ -11,3 +11,9 @@ en:
   js:
     moddashplugin:
       title: "Resource Library"
+      topic_actions:
+        edit: "Edit resource"
+        delete: "Delete resource"
+        confirm_delete: 'Are you sure you want to delete "%{title}"?'
+        edit_failed: "Failed to open resource for editing. Please try again."
+        delete_failed: "Failed to delete resource. Please try again."
